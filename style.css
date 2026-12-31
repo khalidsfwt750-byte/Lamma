@@ -1,0 +1,15 @@
+:root{color-scheme:dark}
+html,body{margin:0;height:100%;overflow:hidden;background:#171b2e;color:#fff;font-family:-apple-system,"SF Arabic",sans-serif;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+#msg{position:fixed;top:0;left:0;right:0;text-align:center;padding:calc(env(safe-area-inset-top,0px) + 12px) 16px;font-weight:600;text-shadow:0 1px 4px #000;pointer-events:none}
+#joy{position:fixed;left:24px;bottom:calc(env(safe-area-inset-bottom,0px) + 28px);width:124px;height:124px;border-radius:50%;background:#ffffff26;border:2px solid #ffffff80;touch-action:none}
+#knob{position:absolute;left:35px;top:35px;width:54px;height:54px;border-radius:50%;background:#fff;pointer-events:none}
+#btn{position:fixed;right:24px;bottom:calc(env(safe-area-inset-bottom,0px) + 44px);width:92px;height:92px;border-radius:50%;border:3px solid #fff;background:#e8a33d;color:#1d1608;font-family:inherit;font-weight:700;font-size:20px;touch-action:none}
+
+#timer{position:fixed;top:calc(env(safe-area-inset-top,0px) + 44px);left:0;right:0;text-align:center;font-weight:700;text-shadow:0 1px 4px #000;pointer-events:none}
+#menu,#blind{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#171b2ef2;z-index:2}
+#blind{z-index:1;background:#000}
+#menu button,#menu input,#start{font:inherit;font-size:18px;padding:12px;border-radius:12px;border:0;width:220px;text-align:center}
+#menu input{-webkit-user-select:text;user-select:text}
+#start{position:fixed;top:calc(env(safe-area-inset-top,0px) + 76px);left:calc(50% - 110px)}
+[hidden]{display:none!important}
